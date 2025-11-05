@@ -22,4 +22,4 @@ EXPOSE 11338 12315
 
 ENV GRAYJAY_MODE=server
 
-ENTRYPOINT ["/bin/bash", "-c", "./Grayjay --${GRAYJAY_MODE}"]
+ENTRYPOINT ["/bin/bash", "-c", "mkdir -p /data && cp -r --update=none /opt/grayjay/* /data && cd /data && ./Grayjay --${GRAYJAY_MODE}"]
